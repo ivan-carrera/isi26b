@@ -1,0 +1,109 @@
+{
+  "01_tps": [
+    "assert importe_linea('2.50', 3, 10) == Decimal('6.75')",
+    "assert total_ticket([(2,3,0),(5,1,20)]) == Decimal('10.00')",
+    "assert clasificar_ticket(10)=='Medio'",
+    "filas=leer_csv('detalle_ventas'); primera=filas[0]['id_venta']\nassert calcular_desde_csv([f for f in filas if f['id_venta']==primera])==Decimal(leer_csv('ventas')[0]['total'])"
+  ],
+  "02_tps": [
+    "assert len(indexar_productos(leer_csv('productos')))==100",
+    "assert buscar_productos({2:{'nombre':'Lápiz'},1:{'nombre':'LÁPIZ'}},'lápiz')==[1,2]",
+    "assert sum(contar_categorias(leer_csv('productos')).values())==100",
+    "assert isinstance(productos_disponibles(leer_csv('productos'),5),set)"
+  ],
+  "03_tps": [
+    "assert validar_cantidad(2)==2\nassert lanza(ValueError,validar_cantidad,0)",
+    "assert descuento_cliente('Estudiante',100)==7",
+    "assert validar_stock('Servicio',20,0)\nassert lanza(ValueError,validar_stock,'Producto',2,1)",
+    "assert reposicion(2,2,1,5)==5"
+  ],
+  "04_tps": [
+    "assert Producto(1,'Lápiz',2).importe(3,10)==Decimal('5.40')",
+    "assert Cliente(1,'A','Empresa').es_empresarial()",
+    "assert DetalleVenta(Producto(1,'x',10),2,5).subtotal()==19",
+    "v=Venta(1); v.agregar(DetalleVenta(Producto(1,'x',2),3)); assert v.total()==6 and v.cantidad_lineas()==1"
+  ],
+  "05_tps": [
+    "assert len(leer_tabla(DATOS/'clientes.csv'))==200",
+    "with TemporaryDirectory() as t:\n    p=Path(t)/'c.csv'; guardar_tabla(p,['id','nombre'],[{'id':1,'nombre':'Muñoz'}]); assert leer_tabla(p)==[{'id':'1','nombre':'Muñoz'}]",
+    "assert guardar_cliente([],1,'Ana')==[{'id_cliente':'1','nombre':'Ana'}]",
+    "assert eliminar_cliente([{'id_cliente':'1'}],[],1)==[]"
+  ],
+  "06_tps": [
+    "assert preparar_stock([{'id_producto':'4','id_ubicacion':'1','existencia':'7'}],1)=={4:7}",
+    "cat={1:{'tipo':'Producto','precio_venta':'2.50'}}; assert procesar_carrito(cat,{1:5},[(1,2)])==(Decimal('5.00'),{1:3})",
+    "with TemporaryDirectory() as t:\n    p=Path(t)/'tickets.csv'; registrar_ticket(p,1,2.5,[(1,1)]); assert len(p.read_text().splitlines())==2"
+  ],
+  "07_mis": [
+    "v=tabla('ventas',['fecha']); assert len(filtrar_periodo(v,'2023-11-01','2026-10-31'))==150000",
+    "assert kpis(pd.DataFrame({'total':[20,30]}),pd.DataFrame({'total_reembolso':[5]}))=={'tickets':2,'bruto':50,'reembolsos':5,'neto':45,'ticket_promedio':25}",
+    "r=ventas_mensuales(tabla('ventas')); assert len(r)==36 and r.tickets.sum()==150000"
+  ],
+  "08_mis": [
+    "d0=tabla('detalle_ventas'); r=integrar_lineas(d0,tabla('productos'),tabla('ventas')); assert len(r)==len(d0)",
+    "v=tabla('ventas'); r=ventas_segmento(v,tabla('clientes')); assert np.isclose(r.sum(),v.total.sum())",
+    "x=integrar_lineas(tabla('detalle_ventas'),tabla('productos'),tabla('ventas')); assert np.isclose(margen_categoria(x).ingresos.sum(),x.subtotal.sum())"
+  ],
+  "09_mis": [
+    "fig=grafico_mensual(tabla('ventas')); assert len(fig.axes[0].lines[0].get_ydata())==36; display(fig); plt.close(fig)",
+    "g=grafico_sucursales(tabla('ventas'),tabla('sucursales')); assert len(g.axes[0].patches)==15; display(g); plt.close(g)",
+    "assert len(top_productos(tabla('detalle_ventas'),10))==10"
+  ],
+  "10_mis": [
+    "g=histograma_tickets(tabla('ventas')); assert len(g.axes[0].patches)>0; display(g); plt.close(g)",
+    "r=resumen_canales(tabla('ventas')); assert r.tickets.sum()==150000",
+    "g=mapa_calor(tabla('ventas')); assert len(g.axes[0].collections)>0; display(g); plt.close(g)"
+  ],
+  "11_mis": [
+    "v=tabla('ventas'); assert len(filtrar_ventas(v,'2023-11','2026-10',list(range(1,16))))==150000",
+    "assert indicadores(pd.DataFrame({'id_venta':[1],'total':[10]}),pd.DataFrame({'id_venta':[1,2],'total_reembolso':[3,8]}))['neto']==7",
+    "r=cumplimiento(tabla('ventas'),tabla('metas_comerciales')); assert len(r)==540"
+  ],
+  "12_crm": [
+    "v=tickets_identificados(tabla('ventas'),tabla('devoluciones'),'2026-10-31'); assert v.id_cliente.notna().all()",
+    "r=calcular_rfm(tickets_identificados(tabla('ventas'),tabla('devoluciones'),'2026-10-31'),'2026-10-31'); assert r.recencia.min()>=0 and r.id_cliente.is_unique",
+    "x=pd.DataFrame({'recencia':[181,10,20],'frecuencia':[10,5,1],'monetario':[500,200,20]}); assert segmentar(x).tolist()==['Inactivo','Valioso','Regular']"
+  ],
+  "13_crm": [
+    "s=saldos_puntos(tabla('movimientos_puntos'),tabla('clientes').id_cliente); assert (s>=0).all()",
+    "r=ficha_cliente(tabla('interacciones_clientes'),tabla('reclamos'),tabla('encuestas_satisfaccion'),1); assert r['reclamos']<=r['interacciones']",
+    "r=respuesta_campanas(tabla('campanas_clientes')); assert r.tasa_pct.between(0,100).all()"
+  ],
+  "14_scm": [
+    "r=alternativas(tabla('productos_proveedores'),tabla('proveedores'),1); assert len(r)>=1 and r.costo_unitario.is_monotonic_increasing",
+    "r=conciliar_compras(tabla('detalle_ordenes_compra'),tabla('detalle_recepciones')); assert (r.pendiente==0).all()",
+    "r=plazos(tabla('ordenes_compra'),tabla('recepciones')); assert r.plazo_dias.notna().all()"
+  ],
+  "15_scm": [
+    "s=reconstruir_stock(tabla('movimientos_inventario')); assert s.min()>=0",
+    "r=auditar_inventario(tabla('inventario'),tabla('movimientos_inventario')); assert (r.diferencia==0).all()",
+    "r=sugerir_reposicion(tabla('inventario'),tabla('politicas_inventario'),1); assert (r.sugerido>=0).all()"
+  ],
+  "16_scm": [
+    "r=desempeno_proveedores(tabla('ordenes_compra'),tabla('recepciones')); assert r.cumplimiento_pct.between(0,100).all()",
+    "r=utilizacion(tabla('despachos'),tabla('vehiculos')); assert r.utilizacion_pct.between(0,100.01).all()",
+    "g=grafico_proveedores(desempeno_proveedores(tabla('ordenes_compra'),tabla('recepciones'))); assert len(g.axes[0].collections)>0; display(g); plt.close(g)"
+  ],
+  "17_dss": [
+    "assert modelo_rentabilidad(20,12,1000,2000)=={'ingresos':20000,'costos':14000,'resultado':6000,'equilibrio':250}",
+    "r=evaluar_escenarios(tabla('escenarios_demanda'),20,12,1000,2000); assert r.loc[r.nombre=='Base','resultado'].iloc[0]==6000",
+    "assert sensibilidad([10,20],5,100,100).resultado.tolist()==[400,1400]"
+  ],
+  "18_dss": [
+    "assert evaluar_expansion(1000,1000,.5,400,0,12)['van']==200",
+    "r=ranking_expansion(tabla('alternativas_expansion'),250000); assert len(r)==4 and r.van.is_monotonic_decreasing",
+    "assert flujo_acumulado(100,50,3)==[-100,-50,0,50]"
+  ],
+  "19_erp": [
+    "s=iniciar_estado(tabla('inventario'),tabla('clientes'),tabla('proveedores')); assert len(s['clientes'])==200 and s['ventas']==[]",
+    "s={'stock':{'1:1':5},'clientes':[1],'proveedores':[1],'ventas':[],'compras':[],'cobrar':[],'pagar':[]}; r=venta_integrada(s,1,1,1,2,3,True); assert r['stock']['1:1']==3 and r['cobrar']==[{'id_venta':1,'saldo':6}] and s['stock']['1:1']==5",
+    "s={'stock':{'1:1':5},'clientes':[1],'proveedores':[1],'ventas':[],'compras':[],'cobrar':[],'pagar':[]}; r=compra_integrada(s,1,1,1,10,2); assert r['stock']['1:1']==15 and r['pagar']==[{'id_compra':1,'saldo':20}]",
+    "with TemporaryDirectory() as t:\n    p=Path(t)/'estado.json'; guardar_estado(p,{'stock':{'1:2':3}}); assert json.loads(p.read_text())=={'stock':{'1:2':3}}"
+  ],
+  "20_erp": [
+    "assert asientos_descuadrados(tabla('detalle_asientos')).empty",
+    "r=resultado_operativo(tabla('detalle_asientos')); assert np.isclose(r['resultado'],r['ventas_netas']-r['costo_neto']-r['gastos_operativos']-r['nomina'],atol=.03)",
+    "r=ejecucion_presupuestaria(tabla('presupuestos'),tabla('gastos')); assert len(r)==len(tabla('presupuestos'))",
+    "assert conciliar_ventas(tabla('ventas'),tabla('devoluciones'),tabla('detalle_asientos'))['diferencia']==0"
+  ]
+}
