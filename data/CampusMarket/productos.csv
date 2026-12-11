@@ -1,0 +1,101 @@
+id_producto,nombre,id_categoria,id_subcategoria,id_marca,tipo,precio_venta,costo_estandar,peso_kg,estado
+1,Libreta Serie 013 Ref. 00001,1,4,13,Producto,2.33,1.48,0.81,Activo
+2,Portaminas Serie 002 Ref. 00002,2,8,2,Producto,0.93,0.57,0.11,Activo
+3,Regla Serie 016 Ref. 00003,3,9,16,Producto,3.96,2.96,1.06,Activo
+4,Calculadora científica Serie 009 Ref. 00004,4,13,9,Producto,17.62,12.12,1.20,Activo
+5,Texto de estadística Serie 016 Ref. 00005,5,19,16,Producto,7.10,5.25,0.58,Activo
+6,Memoria USB Serie 001 Ref. 00006,6,20,1,Producto,4.95,2.75,1.44,Activo
+7,Sobre Serie 004 Ref. 00007,7,28,4,Producto,2.68,1.92,1.42,Activo
+8,Cartucho Serie 010 Ref. 00008,8,29,10,Producto,29.24,19.60,1.76,Activo
+9,Pegamento Serie 004 Ref. 00009,9,35,4,Producto,2.96,1.65,1.63,Activo
+10,Acuarela Serie 007 Ref. 00010,10,37,7,Producto,3.45,2.27,1.64,Activo
+11,Mesa Serie 014 Ref. 00011,11,41,14,Producto,57.64,39.25,0.80,Activo
+12,Fotocopia Serie 003 Ref. 00012,12,44,3,Servicio,0.60,0.15,0.00,Activo
+13,Paño Serie 014 Ref. 00013,13,46,14,Producto,3.55,2.24,1.38,Activo
+14,Cinta adhesiva Serie 003 Ref. 00014,9,34,3,Producto,2.25,1.60,1.09,Activo
+15,Guía de programación Serie 004 Ref. 00015,5,18,4,Producto,21.75,12.94,1.57,Activo
+16,Portaminas Serie 012 Ref. 00016,2,8,12,Producto,1.57,0.99,0.91,Activo
+17,Lienzo Serie 016 Ref. 00017,10,39,16,Producto,7.64,4.79,1.29,Activo
+18,Bloc Serie 004 Ref. 00018,1,3,4,Producto,2.59,1.54,1.85,Activo
+19,Ratón Serie 006 Ref. 00019,6,22,6,Producto,5.08,3.72,2.22,Activo
+20,Tijera Serie 019 Ref. 00020,9,33,19,Producto,1.43,1.00,2.30,Activo
+21,Resma de papel Serie 020 Ref. 00021,1,2,20,Producto,5.24,2.90,1.27,Activo
+22,Papel fotográfico Serie 012 Ref. 00022,8,31,12,Producto,31.34,23.48,1.31,Activo
+23,Lápiz Serie 009 Ref. 00023,2,6,9,Producto,1.17,0.85,2.00,Activo
+24,Bolígrafo Serie 007 Ref. 00024,2,5,7,Producto,1.06,0.63,0.80,Activo
+25,Tijera Serie 013 Ref. 00025,9,33,13,Producto,5.53,3.95,2.10,Activo
+26,Pincel Serie 012 Ref. 00026,10,36,12,Producto,2.15,1.19,1.25,Activo
+27,Manual de cálculo Serie 006 Ref. 00027,5,16,6,Producto,8.32,6.24,0.31,Activo
+28,Grapadora Serie 001 Ref. 00028,9,32,1,Producto,3.74,2.53,0.20,Activo
+29,Pegamento Serie 004 Ref. 00029,9,35,4,Producto,2.27,1.53,2.11,Activo
+30,Bloc Serie 020 Ref. 00030,1,3,20,Producto,2.37,1.30,0.16,Activo
+31,Separador Serie 009 Ref. 00031,7,27,9,Producto,2.28,1.66,0.72,Activo
+32,Tijera Serie 010 Ref. 00032,9,33,10,Producto,3.22,1.73,0.85,Activo
+33,Marcador Serie 010 Ref. 00033,2,7,10,Producto,2.51,1.46,0.45,Activo
+34,Cartucho Serie 016 Ref. 00034,8,29,16,Producto,14.32,8.04,0.80,Activo
+35,Estantería Serie 002 Ref. 00035,11,42,2,Producto,68.44,47.97,1.86,Activo
+36,Separador Serie 002 Ref. 00036,7,27,2,Producto,0.92,0.53,0.06,Activo
+37,Libreta Serie 006 Ref. 00037,1,4,6,Producto,2.32,1.69,2.07,Activo
+38,Regla Serie 010 Ref. 00038,3,9,10,Producto,2.14,1.44,2.14,Activo
+39,Tóner Serie 014 Ref. 00039,8,30,14,Producto,7.64,4.11,0.94,Activo
+40,Cartulina Serie 010 Ref. 00040,10,38,10,Producto,2.39,1.27,0.40,Activo
+41,Lápiz Serie 009 Ref. 00041,2,6,9,Producto,1.09,0.59,1.51,Activo
+42,Texto de física Serie 019 Ref. 00042,5,17,19,Producto,19.85,13.17,0.32,Activo
+43,Memoria USB Serie 004 Ref. 00043,6,20,4,Producto,4.83,3.41,0.93,Activo
+44,Jabón Serie 012 Ref. 00044,13,47,12,Producto,3.24,1.89,2.40,Activo
+45,Manual de cálculo Serie 011 Ref. 00045,5,16,11,Producto,10.14,7.27,2.49,Activo
+46,Texto de física Serie 010 Ref. 00046,5,17,10,Producto,10.93,5.93,1.93,Activo
+47,Separador Serie 017 Ref. 00047,7,27,17,Producto,3.99,2.82,0.79,Activo
+48,Bloc Serie 006 Ref. 00048,1,3,6,Producto,3.08,2.26,1.73,Activo
+49,Tóner Serie 020 Ref. 00049,8,30,20,Producto,26.04,18.22,1.77,Activo
+50,Resma de papel Serie 007 Ref. 00050,1,2,7,Producto,2.20,1.50,0.98,Activo
+51,Adaptador Serie 011 Ref. 00051,6,24,11,Producto,6.54,4.67,1.61,Activo
+52,Pincel Serie 011 Ref. 00052,10,36,11,Producto,3.28,1.77,0.05,Activo
+53,Archivador Serie 017 Ref. 00053,7,26,17,Producto,2.77,1.59,0.54,Activo
+54,Cuaderno Serie 009 Ref. 00054,1,1,9,Producto,2.59,1.44,1.32,Activo
+55,Acuarela Serie 006 Ref. 00055,10,37,6,Producto,2.17,1.39,0.43,Activo
+56,Texto de estadística Serie 001 Ref. 00056,5,19,1,Producto,13.36,9.27,0.43,Activo
+57,Lápiz Serie 008 Ref. 00057,2,6,8,Producto,1.43,0.96,2.09,Activo
+58,Estantería Serie 017 Ref. 00058,11,42,17,Producto,168.22,120.66,2.47,Activo
+59,Texto de física Serie 001 Ref. 00059,5,17,1,Producto,31.48,17.76,1.40,Activo
+60,Cinta adhesiva Serie 018 Ref. 00060,9,34,18,Producto,1.82,1.26,2.10,Activo
+61,Calculadora básica Serie 011 Ref. 00061,4,14,11,Producto,19.10,10.93,2.48,Activo
+62,Archivador Serie 003 Ref. 00062,7,26,3,Producto,1.22,0.72,0.37,Activo
+63,Teclado Serie 007 Ref. 00063,6,23,7,Producto,6.88,4.72,1.13,Activo
+64,Desinfectante Serie 012 Ref. 00064,13,48,12,Producto,3.72,2.77,0.99,Activo
+65,Lápiz Serie 007 Ref. 00065,2,6,7,Producto,2.28,1.52,0.22,Activo
+66,Texto de estadística Serie 003 Ref. 00066,5,19,3,Producto,9.02,4.89,1.89,Activo
+67,Tijera Serie 014 Ref. 00067,9,33,14,Producto,2.00,1.33,1.10,Activo
+68,Marcador Serie 014 Ref. 00068,2,7,14,Producto,0.46,0.25,1.18,Activo
+69,Teclado Serie 003 Ref. 00069,6,23,3,Producto,8.45,6.12,0.39,Activo
+70,Archivador Serie 006 Ref. 00070,7,26,6,Producto,1.48,1.02,0.47,Activo
+71,Bloc Serie 005 Ref. 00071,1,3,5,Producto,1.85,1.05,2.27,Activo
+72,Archivador Serie 014 Ref. 00072,7,26,14,Producto,1.62,0.89,0.13,Activo
+73,Regla Serie 015 Ref. 00073,3,9,15,Producto,3.06,1.75,0.60,Activo
+74,Pincel Serie 015 Ref. 00074,10,36,15,Producto,1.57,1.17,0.74,Activo
+75,Lápiz Serie 019 Ref. 00075,2,6,19,Producto,0.63,0.40,1.24,Activo
+76,Texto de estadística Serie 016 Ref. 00076,5,19,16,Producto,35.54,24.97,1.47,Activo
+77,Pincel Serie 007 Ref. 00077,10,36,7,Producto,1.97,1.32,1.24,Activo
+78,Archivador Serie 003 Ref. 00078,7,26,3,Producto,1.45,0.95,0.23,Activo
+79,Guía de programación Serie 013 Ref. 00079,5,18,13,Producto,30.89,17.36,0.62,Activo
+80,Regla Serie 019 Ref. 00080,3,9,19,Producto,12.89,9.51,2.11,Activo
+81,Separador Serie 020 Ref. 00081,7,27,20,Producto,1.41,0.84,1.60,Activo
+82,Tijera Serie 005 Ref. 00082,9,33,5,Producto,2.29,1.50,1.63,Activo
+83,Estantería Serie 005 Ref. 00083,11,42,5,Producto,59.20,40.49,1.68,Activo
+84,Cinta adhesiva Serie 001 Ref. 00084,9,34,1,Producto,6.29,4.23,1.91,Activo
+85,Ratón Serie 003 Ref. 00085,6,22,3,Producto,5.69,4.19,0.16,Activo
+86,Memoria USB Serie 012 Ref. 00086,6,20,12,Producto,8.12,4.57,0.93,Activo
+87,Resma de papel Serie 011 Ref. 00087,1,2,11,Producto,3.45,2.21,1.36,Activo
+88,Desinfectante Serie 008 Ref. 00088,13,48,8,Producto,3.94,2.44,0.86,Activo
+89,Cuaderno Serie 007 Ref. 00089,1,1,7,Producto,1.98,1.26,2.11,Activo
+90,Lienzo Serie 017 Ref. 00090,10,39,17,Producto,3.43,1.91,1.22,Activo
+91,Texto de física Serie 010 Ref. 00091,5,17,10,Producto,6.61,3.70,1.93,Activo
+92,Marcador Serie 017 Ref. 00092,2,7,17,Producto,1.14,0.67,2.13,Activo
+93,Marcador Serie 020 Ref. 00093,2,7,20,Producto,1.12,0.67,1.27,Activo
+94,Texto de física Serie 007 Ref. 00094,5,17,7,Producto,14.30,8.93,2.28,Activo
+95,Archivador Serie 005 Ref. 00095,7,26,5,Producto,1.89,1.26,1.48,Activo
+96,Teclado Serie 020 Ref. 00096,6,23,20,Producto,11.46,7.67,2.13,Activo
+97,Cuaderno Serie 013 Ref. 00097,1,1,13,Producto,3.86,2.40,0.86,Activo
+98,Ratón Serie 006 Ref. 00098,6,22,6,Producto,9.84,6.10,1.26,Activo
+99,Bolígrafo Serie 013 Ref. 00099,2,5,13,Producto,1.52,0.88,1.34,Activo
+100,Marcador Serie 011 Ref. 00100,2,7,11,Producto,1.32,0.87,0.28,Activo
