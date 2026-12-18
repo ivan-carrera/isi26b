@@ -2,12 +2,14 @@
 Escuela Politécnica Nacional · Ingeniería en Ciencia de Datos e Inteligencia Artificial · ISID223 Introducción a los Sistemas de Información - 2026-B.
 
 ## Secuencia
-| Lab | SI    | Tema                                        |
-|-----|-------|---------------------------------------------|
-| 01  | Intro | Introducción a Python                       |
-| 02  | Intro | Titanic                                     |
-| 03  | TPS   | Cálculo de una venta                        |
-| 04  | TPS   | Catálogo de productos                       |
+| Lab | SI    | Tema                    |
+|-----|-------|-------------------------|
+| 01  | Intro | Introducción a Python   |
+| 02  | Intro | Titanic                 |
+| 03  | TPS   | Cálculo de una venta    |
+| 04  | TPS   | Catálogo de productos   |
+| 05  | TPS   | Operaciones CRUD        |
+| 06  | MIS   | Procesamiento de ventas |
 
 ## Bibliografía y alcance
 - Rainer, Prince y Cegielski, *Introduction to Information Systems*, 5.ª ed.: capítulos 5, 10, 11, 12 y 13.
